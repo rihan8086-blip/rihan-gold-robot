@@ -1,0 +1,13 @@
+د APK جوړولو چټکه لاره (د GitHub Actions له لارې):
+1) دا ZIP په کمپیوټر کې Extract کړئ.
+2) GitHub.com ته ننوځئ او نوی Repository جوړ کړئ.
+3) د ZIP دننه د RIHAN_GOLD_ROBOT_v05 فولډر ټول فایلونه Repository ته Upload کړئ، په شمول د .github فولډر.
+4) د Repository په Actions برخه کې "Build Rihan Gold Robot APK" انتخاب کړئ.
+5) "Run workflow" ووهئ.
+6) د workflow بریالی کېدو وروسته د Artifacts برخه کې Rihan-Gold-Robot-debug-apk ډاونلوډ کړئ.
+7) ZIP extract کړئ؛ app-debug.apk موبایل ته ولېږئ او نصب یې کړئ.
+
+یادونه:
+- دا workflow د APK د جوړولو اتومات هڅه کوي؛ تر هغه APK تیار نه ګڼل کېږي چې GitHub build په بریالیتوب بشپړ شوی نه وي.
+- د APK جوړېدل د MT5 سرور/VPS اتصال یا د EA د Compile او Demo ازموینې معنا نه لري.
+- د GitHub حساب ته د اپ د سرچینې فایلونه پورته کېږي؛ API token، broker password او د حساب محرمانه معلومات مه ورپورته کوئ.
